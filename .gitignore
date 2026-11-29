@@ -1,0 +1,20 @@
+# Patient data and anything that names patients: never commit
+split.json
+*.nii
+*.nii.gz
+*.zip
+data/
+All MRI scans/
+
+# Trained weights and run outputs (kept on Google Drive)
+*.pt
+*.pth
+*.npz
+train_*/
+inference_*/
+thresholds_*/
+preprocessed_*/
+
+# Notebook and Python clutter
+.ipynb_checkpoints/
+__pycache__/
